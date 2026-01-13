@@ -22,7 +22,7 @@ class RenderBlockWidget extends WidgetType {
   }
 
   eq(widget: RenderBlockWidget): boolean {
-    return widget.source === widget.source;
+    return this.source === widget.source;
   }
 
   toDOM(): HTMLElement {
